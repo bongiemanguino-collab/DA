@@ -1,0 +1,4 @@
+# Core bot, webhook, CLI, and tests use only the Python standard library.
+# These are only needed for the Google Sheets service-account backend.
+google-api-python-client
+google-auth
